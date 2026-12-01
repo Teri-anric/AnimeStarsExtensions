@@ -23,7 +23,8 @@
 }
 
 body.as-hide-snow .snowflakes-box,
-body.as-hide-snow .snowball-box {
+body.as-hide-snow .snowball-box,
+body.as-hide-snow .animesss-snow {
     display: none !important;
     visibility: hidden !important;
 }
